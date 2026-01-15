@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="normal">
+
+<header>
+    <h1>🌤 Weather App</h1>
+</header>
+
+<main>
+    <div id="app">
+        <h2>Current Weather</h2>
+        <input type="text" id="cityInput" placeholder="Search city">
+        <button onclick="searchCity()">Search</button>
+
+        <div id="weatherBox">
+            <img id="icon" alt="weather icon">
+            <div>
+                <h1 id="temp">--°C</h1>
+                <p id="cityName">Loading...</p>
+                <p id="condition"></p>
+            </div>
+        </div>
+    </div>
+
+    <section id="carouselSection">
+        <h3>Weather in Other Cities</h3>
+        <div id="carouselWrapper">
+            <div id="carousel"></div>
+        </div>
+    </section>
+
+    <!-- Sunny -->
+    <div id="sun"></div>
+
+    
+
+    <!-- Clouds -->
+    <div id="clouds">
+        <span class="cloud c1"></span>
+        <span class="cloud c2"></span>
+        <span class="cloud c3"></span>
+    </div>
+
+    <!-- Snow -->
+    <div id="snow"></div>
+</main>
+
+<footer>
+    © 2026 Weather App Sanika_B
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
